@@ -1,0 +1,29 @@
+# 环境变量 - 包含敏感信息
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude
+.claude/
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+
+# 个人文件
+*.pdf
+*.docx
+~$*
+系统链接.txt
