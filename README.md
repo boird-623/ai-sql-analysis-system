@@ -76,9 +76,9 @@ streamlit run app.py
 
 <!-- 在此处粘贴应用截图 -->
 
-![首页](screenshots/home.png)
+<img width="2520" height="1179" alt="image" src="https://github.com/user-attachments/assets/9a067934-c962-4336-b9a5-32c5c97902e4" />
+<img width="2529" height="1149" alt="image" src="https://github.com/user-attachments/assets/3efcb326-1ff3-4552-878a-baab6ae9810d" />
 
-![查询示例](screenshots/query.png)
 
 ## License
 
